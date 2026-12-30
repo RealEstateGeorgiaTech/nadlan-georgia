@@ -16,6 +16,13 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/icon.png">
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+try{if(localStorage.getItem('consent')==='granted')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'})}catch(e){}
+dataLayer.push({page_type:'home',language:'he'});
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-TVM9HS5X');
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&amp;family=Heebo:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
@@ -63,8 +70,8 @@
 <section class="band" id="lead"><div class="wrap two">
  <div><h2>קבלו רשימת דירות מותאמת</h2><p>ספרו לנו על התקציב והמטרה, ונשלח אפשרויות ונענה על שאלות. איך אנחנו מטפלים בפרטים שלכם: ב<a href="pratiyut/">מדיניות הפרטיות</a>.</p>
  <p class="sub"><a href="odot/">אודות</a></p></div>
- <form data-lead action="/api/lead" method="post"><label>שם<input name="name" autocomplete="name" required></label>
-<label>וואטסאפ, טלגרם או אימייל<input name="contact" required></label>
+ <form data-lead action="/api/lead" method="post"><label>שם<input class="ym-disable-keys ym-hide-content" name="name" autocomplete="name" required></label>
+<label>וואטסאפ, טלגרם או אימייל<input class="ym-disable-keys ym-hide-content" name="contact" required></label>
 <label>עיר<select name="city"><option>עדיין לא החלטתי</option><option>בטומי</option><option>טביליסי</option><option>מקום אחר בגאורגיה</option></select></label>
 <label>תקציב<select name="budget"><option>עד 80,000$</option><option>80,000–150,000$</option><option>150,000–300,000$</option><option>מעל 300,000$</option></select></label>
 <label>מטרה<select name="goal"><option>השקעה והשכרה</option><option>דירת נופש</option><option>אשרת שהייה</option></select></label><label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><p class="sub">בשליחת הטופס אתם מאשרים את <a href="pratiyut/">מדיניות הפרטיות</a>.</p><button class="btn" type="submit">שליחת פנייה</button><div class="ok" role="status" data-sent="תודה, הפנייה נשלחה." data-failed="שליחת הפנייה נכשלה. נסו שוב מאוחר יותר."></div></form>
@@ -72,10 +79,10 @@
 
 </main>
 <footer class="band"><div class="wrap"><div class="cols">
-<div><p><b>נדל״ן·גאורגיה</b> הוא מדריך בעברית לרוכשי נדל״ן בגאורגיה: מחירים, תהליך הרכישה, מיסים ותשואה.</p><p>המידע באתר הוא מידע כללי ואינו ייעוץ משפטי או ייעוץ מס.</p></div>
+<div><p><b>נדל״ן·גאורגיה</b> הוא מדריך בעברית לרוכשי נדל״ן בגאורגיה: מחירים, תהליך הרכישה, מיסים ותשואה.</p><p>המידע באתר הוא מידע כללי ואינו ייעוץ משפטי או ייעוץ מס.</p><p><button type="button" class="linkbtn" data-cookies>הגדרות עוגיות</button></p></div>
 <div><p><b>ערים</b></p><ul><li><a href="batumi/">בטומי</a></li><li><a href="tbilisi/">טביליסי</a></li></ul></div><div><p><b>רכישה</b></p><ul><li><a href="eich-liknot/">איך קונים</a></li><li><a href="knia-merahok/">רכישה מרחוק</a></li><li><a href="misim/">מיסים</a></li><li><a href="toshavut/">אשרת שהייה</a></li><li><a href="tsua/">תשואה</a></li></ul></div><div><p><b>האתר</b></p><ul><li><a href="tisot/">טיסות ונסיעה</a></li><li><a href="shelot/">שאלות נפוצות</a></li><li><a href="odot/">אודות</a></li><li><a href="kesher/">צור קשר</a></li><li><a href="pratiyut/">פרטיות</a></li></ul></div>
 </div></div></footer>
-
+<div class="consent" role="region" aria-label="Cookies" hidden><p>אנחנו משתמשים בעוגיות למדידת ביקורים. אפשר לסרב ולהמשיך להשתמש באתר.</p><div><button type="button" class="btn" data-consent="granted">אישור</button><button type="button" class="btn ghost" data-consent="denied">סירוב</button></div></div>
 <script src="assets/site.js" defer></script>
 </body>
 </html>
